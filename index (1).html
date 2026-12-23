@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sumit · B.Com Semester III Examination Preparation</title>
+<meta name="claude:search" content="A B.Com Semester III study library for six subjects, with unit topics, 50 short questions and answers per subject and three 100 mark sample papers each. Minimal editorial design in warm off-white and charcoal.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#faf7f1;--card:#fffdf9;--ink:#2b2a27;--mut:#716b61;--line:#e4dccd;--beige:#f0e9dc;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1a18;--card:#232220;--ink:#ece7dd;--mut:#aaa397;--line:#3a3732;--beige:#2e2b26;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1b1a18;--card:#232220;--ink:#ece7dd;--mut:#aaa397;--line:#3a3732;--beige:#2e2b26;color-scheme:dark}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+main,nav,footer{max-width:46rem;margin:auto;padding:0 1.25rem}
+a{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 1.25rem;border-bottom:1px solid var(--line);font-size:.85rem}
+nav a{padding:.8rem 0;color:var(--mut)}
+nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.25;margin:0}
+h1{font-size:3.6rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+h2{font-size:1.75rem}
+h3{font-size:1.3rem;margin-top:2rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+p{margin:.4rem 0}
+small,.mut,footer{color:var(--mut);font-size:.85rem;font-family:Inter,system-ui,sans-serif}
+header,.head{text-align:center;padding:2.5rem 0 1.75rem}
+.row{display:grid;grid-template-columns:2.5rem 1fr auto;gap:.75rem;padding:1.1rem .5rem;border-bottom:1px solid var(--line);transition:background .2s}
+a.row:hover{background:var(--beige)}
+.no{font:500 1.3rem "Cormorant Garamond",Georgia,serif;color:var(--mut)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary.row{border:0}
+details[open]{background:var(--card)}
+details>p{margin:0;padding:0 .5rem 1.1rem 3.75rem;color:var(--mut)}
+.back{display:inline-block;margin-top:1.25rem;font-size:.85rem;color:var(--mut)}
+select,input{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:.65rem .8rem;margin-top:.75rem}
+footer{padding-block:2.5rem;text-align:center}
+:focus-visible{outline:2px solid var(--ink)}
+@media print{:root,:root:not([data-theme=light]),:root[data-theme=dark]{--bg:#fff;--card:#fff;--ink:#000;--mut:#333;--line:#bbb}nav,.back,select,footer,details>p,.tip{display:none}.row{padding:.35rem 0;break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app"></main>
+<footer>Prepared for Sumit Kumar Muni · Vikram Deb University</footer>
+<script>
+const N=[["Financial Markets and Institutions","12 January 2027, 10 AM"],["GST and other Indirect Taxes (Customs)","16 January 2027, 10 AM"],["Management Accounting","18 January 2027, 10 AM"],["Financial Literacy","20 January 2027, 2 PM"],["Entrepreneurship Development and Start-up","22 January 2027, 2 PM"],["Understanding India","27 January 2027, 2 PM"]];
+const Q=`What is a financial system?|A network of institutions, markets, instruments and services that moves money from savers to borrowers.
+What is a financial market?|A place or system where financial assets such as shares and bonds are bought and sold.
+What is a financial institution?|An organisation that deals in money, such as a bank or insurance company.
+What is financial intermediation?|A middleman, such as a bank, collects savings and lends them to those who need funds.
+Name the four components of the financial system.|Financial institutions, markets, instruments and services.
+What is a financial instrument?|A document or contract showing a financial claim, such as a share, bond or bill.
+What is the money market?|A market for short-term funds with maturity up to one year.
+What is call money?|Money lent between banks for one day, repayable on demand.
+What is a Treasury bill?|A short-term government security issued at a discount for 91, 182 or 364 days.
+What is commercial paper?|An unsecured short-term promissory note issued by strong companies.
+What is a certificate of deposit?|A negotiable short-term deposit instrument issued by banks and financial institutions.
+What is the capital market?|A market for medium and long-term funds, such as shares and debentures.
+What is the primary market?|The market where new securities are issued for the first time.
+What is the secondary market?|The market where already issued securities are traded, such as a stock exchange.
+What is a debenture?|A debt instrument of a company that usually pays fixed interest.
+What is a commercial bank?|A bank that accepts deposits and gives loans to earn profit.
+What is working capital finance?|Short-term finance for daily needs such as stock, wages and bills.
+What is an NPA?|A Non-Performing Asset is a loan whose interest or principal is usually overdue for more than 90 days.
+What is financial inclusion?|Giving affordable banking, credit and insurance to all, especially the poor.
+What is an NBFC?|A Non-Banking Financial Company gives financial services without a full banking licence.
+What is a mutual fund?|A fund that pools money from many investors and invests it in securities.
+What is leasing?|The owner (lessor) lets another person (lessee) use an asset for rent.
+What is factoring?|Selling trade debts to a factor, who gives cash early and collects the money.
+What is a letter of credit?|A bank’s promise to pay the seller when the stated documents are presented.
+What is venture capital?|Money invested in new, risky businesses with high growth potential, usually for equity.
+State three functions of the financial system.|1. Mobilises savings. 2. Allocates funds to productive uses. 3. Provides payment, liquidity and risk-sharing facilities.
+How does the financial system help economic development?|It encourages saving, increases investment and helps industry grow. This creates jobs and income.
+Give an overview of the Indian financial system.|It has regulators (RBI, SEBI, IRDAI, PFRDA), banks and other institutions, money and capital markets, and many instruments and services.
+State three functions of the money market.|1. Meets short-term fund needs. 2. Gives banks liquidity. 3. Helps the RBI carry out monetary policy.
+How is the Indian money market organised?|It has an organised sector (RBI, banks, call money, bills) and an unorganised sector (moneylenders, indigenous bankers).
+What is the role of the RBI in the money market?|It controls liquidity using the repo rate, open market operations and reserve ratios (CRR and SLR).
+State three functions of the capital market.|1. Mobilises long-term savings. 2. Provides capital to companies and government. 3. Gives liquidity to investors.
+What is the Indian debt market?|The market for fixed-income securities. It includes government securities and corporate bonds. Investors earn interest.
+Differentiate primary and secondary markets.|Primary sells new securities and money goes to the issuer. Secondary trades existing securities between investors.
+State the role of stock exchanges in India.|They provide a regulated place to trade, fix prices through demand and supply, and give liquidity. Examples are BSE and NSE.
+State the role of SEBI.|SEBI protects investors, regulates the securities market and promotes its development.
+State the role of banks in project finance.|Banks study whether a project is viable, give long-term loans, often jointly, and monitor its progress.
+What are DFIs? Give examples.|Development Financial Institutions give long-term finance for development. Examples: NABARD, SIDBI, EXIM Bank and NaBFID.
+State three causes of NPAs.|1. Poor credit appraisal. 2. Wilful default. 3. Business failure or economic slowdown.
+How can NPAs be reduced?|By careful appraisal, regular follow-up, and recovery through the SARFAESI Act or the Insolvency and Bankruptcy Code.
+Differentiate life and non-life insurance.|Life insurance covers human life, usually long term. Non-life covers health, property, vehicles etc., usually for one year.
+Differentiate a bank and an NBFC.|An NBFC cannot accept demand deposits, issue cheques drawn on itself or give DICGC deposit insurance. A bank can.
+Name three types of mutual funds.|Equity funds (shares), debt funds (bonds) and hybrid funds (both).
+State the role of mutual funds in the capital market.|They collect small savings, invest them in securities and add liquidity and stability to the market.
+How are mutual funds regulated in India?|SEBI registers and regulates them under its mutual fund regulations. AMFI is the industry body that promotes good practices.
+What are financial services? Give types.|Services related to money. Fund-based: leasing, factoring. Fee-based: credit rating, merchant banking.
+Differentiate leasing and hire purchase.|In leasing, ownership stays with the lessor. In hire purchase, the buyer becomes owner after the last instalment.
+What are consumer and housing finance?|Consumer finance is credit to buy goods such as a TV or car. Housing finance is a long-term loan to buy, build or repair a house.
+What is a bank guarantee?|A bank promises to pay the beneficiary if its customer fails to meet an obligation. It builds trust in contracts.
+What is a credit rating agency? Give examples.|It judges a borrower’s or security’s ability to repay. Examples: CRISIL, ICRA and CARE.`.split("\n").map(x=>x.split("|"));
+const P=t=>t.split("\n").map(x=>x.split("|"));
+const G=P(`What is an indirect tax?|Tax on goods or services whose burden can be passed to the buyer.
+What is GST?|A destination-based tax on the supply of goods and services.
+When did GST start in India?|1 July 2017.
+Which Amendment introduced GST?|The 101st Constitutional Amendment Act, 2016.
+Which Article provides for the GST Council?|Article 279A.
+Who chairs the GST Council?|The Union Finance Minister.
+What is a taxable person?|A person who is registered or liable to be registered under GST.
+What is input tax?|GST charged on purchases used in business.
+What is Input Tax Credit?|Deducting tax paid on inputs from tax payable on outputs.
+What is blocked credit?|ITC not allowed under section 17(5), such as on personal use.
+What is a composite supply?|Naturally bundled supplies with one principal supply.
+What is a mixed supply?|Separate supplies sold together for one price, not naturally bundled.
+What is consideration?|Payment in money or kind for a supply.
+What is an intra-state supply?|Supplier and place of supply are in the same State. CGST and SGST apply.
+What is an inter-state supply?|Supplier and place of supply are in different States. IGST applies.
+What is reverse charge?|The recipient pays the tax instead of the supplier.
+Name the main GST rates now.|5% and 18%, with 40% for select luxury and sin goods, plus nil and special rates.
+What is a tax invoice?|A document showing details of a supply and the tax charged.
+What is GSTR-1?|Return of outward supplies.
+What is GSTR-3B?|Summary return with tax payment.
+What is GSTR-9?|Annual return.
+What is an e-way bill?|An electronic document for moving goods, generally worth over Rs. 50,000.
+What is TDS under GST?|Tax deducted by notified recipients, such as government bodies, while paying suppliers.
+What is TCS under GST?|Tax collected by e-commerce operators on sales made through them.
+What is customs duty?|Tax on imports and certain exports.
+State features of indirect tax.|Burden can be shifted, it is included in price, and it is often regressive.
+Differentiate direct and indirect tax.|Direct tax is on income or wealth and cannot be shifted. Indirect tax is on supply and can be shifted.
+State features of GST.|Destination based, dual (Centre and State), with credit along the supply chain.
+State the composition of the GST Council.|Union Finance Minister, Union Minister of State for revenue or finance, and State ministers.
+State voting weights in the GST Council.|Centre one-third, States two-thirds. A decision needs three-fourths of weighted votes.
+State functions of the GST Council.|It recommends rates, exemptions, thresholds and model laws.
+State conditions for claiming ITC.|Hold an invoice, receive the supply, tax is paid to government, and file returns.
+Give examples of blocked credit.|Most passenger motor vehicles, food and beverages, and club membership, subject to exceptions.
+What does supply include?|Sale, transfer, barter, exchange, licence, rental, lease or disposal for consideration in business.
+What is place of supply?|The location that decides whether tax is intra-state or inter-state.
+What is time of supply of goods?|Generally the invoice date or last date to issue it. It fixes when tax is due.
+What is value of supply?|The transaction value, when parties are unrelated and price is the sole consideration.
+What is the composition levy?|A simple scheme for small taxpayers: low rate, fewer returns and no ITC.
+Who can grant GST exemptions?|The Government, on the GST Council's recommendation, by notification.
+Give exempted goods and services.|Fresh milk and vegetables; health care and many education services.
+Who must register under GST?|Those crossing the turnover limit (generally Rs. 40 lakh goods, Rs. 20 lakh services; lower in some States) and certain compulsory cases.
+Differentiate credit note and debit note.|A credit note reduces value or tax. A debit note increases it.
+Name the three electronic ledgers.|Liability ledger shows dues, credit ledger shows ITC, cash ledger shows deposits.
+Name types of GST assessment.|Self, provisional, scrutiny, best judgment and summary assessment.
+State interest under GST.|Generally 18% a year on late tax payment.
+State a penalty under GST.|For tax evasion offences: Rs. 10,000 or the tax evaded, whichever is higher.
+What is GST audit?|Checking records and returns to verify tax paid, ITC and compliance.
+State steps in filing a return.|Enter data, validate, upload, pay tax and verify with DSC or EVC.
+How are return errors corrected?|Use the error report and amendment tables within the time limit.
+Name types of customs duty.|Basic customs duty, social welfare surcharge, anti-dumping duty and safeguard duty. IGST is also charged on imports.`);
+const M=P(`What is management accounting?|Providing accounting information to managers for planning, control and decisions.
+What is cost accounting?|Recording and analysing costs to find and control cost.
+What is financial accounting?|Recording transactions to show profit and financial position.
+What is cost control?|Keeping costs within set standards.
+What is cost reduction?|A permanent real saving in unit cost without losing quality.
+What is a budget?|A financial or quantitative plan for a future period.
+What is budgetary control?|Comparing actual results with budgets and taking action.
+What is a fixed budget?|A budget for one level of activity.
+What is a flexible budget?|A budget that changes with the activity level.
+What is a functional budget?|A budget for one function, such as sales or production.
+What is zero base budgeting?|Every expense is justified afresh from zero.
+What is standard cost?|A predetermined cost under given conditions.
+What is a variance?|The difference between standard and actual.
+Write the material cost variance formula.|(SQ for actual output × SP) − (AQ × AP).
+Write the labour rate variance formula.|(Standard rate − Actual rate) × Actual hours paid.
+What is marginal cost?|The extra cost of one more unit.
+What is contribution?|Sales − Variable cost.
+Write the P/V ratio formula.|Contribution ÷ Sales × 100.
+What is the break-even point?|Sales level with no profit and no loss.
+Write the BEP formula in units.|Fixed cost ÷ Contribution per unit.
+What is margin of safety?|Actual sales − Break-even sales.
+What is angle of incidence?|The angle between the sales and total cost lines at BEP.
+What is a key factor?|A limited resource that restricts output.
+What is a relevant cost?|A future cost that differs between choices.
+What is differential cost?|The change in total cost between two choices.
+State objectives of management accounting.|Help in planning, controlling, decision making and reporting.
+State the nature of management accounting.|Future oriented, selective, internal and not compulsory.
+State the scope of management accounting.|Cost accounting, budgeting, statement analysis and reporting.
+Differentiate financial and management accounting.|Financial is compulsory, historical and for outsiders. Management is optional, forward looking and for managers.
+Differentiate cost control and cost reduction.|Control keeps to standards. Reduction lowers the standard itself permanently.
+State merits of budgetary control.|Better planning, coordination and control of waste.
+State limitations of budgetary control.|Based on estimates, costly, and may face staff resistance.
+What is performance budgeting?|Budget linked to activities and measurable results.
+What is programme budgeting?|Funds are allotted to programmes according to their objectives.
+State advantages of standard costing.|Measures efficiency, controls cost and helps pricing.
+State limitations of standard costing.|Standards are hard to set, costly and quickly outdated.
+Write material price and usage variances.|Price: (SP − AP) × AQ. Usage: (SQ − AQ) × SP.
+Write the sales value variance.|Actual sales − Budgeted sales.
+Name the control ratios.|Activity = standard hours of output ÷ budgeted hours. Capacity = actual ÷ budgeted hours. Efficiency = standard ÷ actual hours. All × 100.
+Differentiate absorption and marginal costing.|Absorption charges fixed cost to products. Marginal treats it as a period cost.
+State assumptions of CVP analysis.|Constant price and unit variable cost, fixed total fixed cost, stable sales mix.
+Sales Rs.1,00,000, variable cost Rs.60,000. Find P/V ratio.|40,000 ÷ 1,00,000 × 100 = 40%.
+Fixed cost Rs.20,000, P/V ratio 40%. Find BEP sales.|20,000 ÷ 40% = Rs.50,000.
+What is the cost indifference point?|Volume where two options cost the same: difference in fixed costs ÷ difference in unit variable costs.
+State steps in decision making.|Define problem, find options, collect data, compare, choose and review.
+How is a product mix chosen with a key factor?|Rank by contribution per unit of the key factor.
+When should a special order be accepted?|When extra revenue exceeds extra cost and regular sales are unaffected.
+When should a firm make rather than buy?|When relevant cost of making is below the buying price.
+When should a product be processed further?|When extra revenue exceeds extra processing cost.
+When should a firm shut down temporarily?|When contribution is less than the fixed cost saved by closing, net of shutdown costs.`);
+const F=P(`What is financial literacy?|Knowledge and skill to manage money wisely.
+What is a financial goal?|A money target to be met by a set time.
+Expand SMART.|Specific, Measurable, Achievable, Relevant, Time-bound.
+What is a financial plan?|A roadmap for income, spending, saving and investing.
+What is a budget?|A plan of income and expenses.
+What is income?|Money received, such as salary or interest.
+What is a fixed expense?|A cost that stays about the same, such as rent.
+What is a variable expense?|A cost that changes, such as entertainment.
+What is saving?|Income not spent now.
+What is an emergency fund?|Money kept for unexpected needs.
+What is a savings account?|A bank account that keeps money safe and pays interest.
+What is a recurring deposit?|Regular monthly deposit for a fixed term.
+What is investing?|Putting money into assets to earn a return.
+What is a share?|A unit of ownership in a company.
+What is a bond?|A loan to an issuer that pays interest.
+What is a mutual fund?|Pooled money managed by professionals.
+What is return?|Gain or loss on an investment.
+What is risk?|Chance that actual return differs from expected.
+What is diversification?|Spreading money to reduce risk.
+What is asset allocation?|Dividing money among asset classes.
+What is a credit score?|A number showing creditworthiness; CIBIL ranges from 300 to 900.
+What is a credit report?|A record of loans and repayments.
+What is debt?|Money borrowed that must be repaid.
+What is insurance?|A contract that covers risk in return for a premium.
+What is a premium?|Payment made to keep a policy active.
+State the importance of financial literacy.|Better decisions, more savings and protection from debt and fraud.
+State objectives of financial literacy.|Teach budgeting, saving, investing and safe borrowing.
+How do financial decisions affect well-being?|Good ones give security and less stress. Poor ones cause debt.
+How should goals be prioritised?|Needs and urgent goals first, then wants, matching personal values.
+State steps in a financial plan.|Assess position, set goals, budget, act and review.
+State steps to create a budget.|List income, list expenses, set limits, track and adjust.
+What is the 50-30-20 rule?|50% needs, 30% wants, 20% savings.
+How can expenses be tracked?|Use a diary, app or bank statement.
+State the importance of saving.|It meets emergencies, goals and future needs.
+How can an emergency fund be built?|Save monthly, automate it and aim for 3 to 6 months of expenses.
+Name saving options.|Savings account, fixed and recurring deposits, PPF and post office schemes.
+Explain risk and return.|Higher expected return usually comes with higher risk.
+Differentiate long and short-term investing.|Long term suits growth over years. Short term suits safety and liquidity.
+Name types of investment risk.|Market, inflation, credit, liquidity and interest rate risk.
+State the importance of good credit.|Easier loans, lower interest and higher limits.
+How should credit cards be managed?|Pay the full bill on time and keep usage low.
+Name types of debt.|Secured, unsecured, revolving and instalment debt.
+Name debt repayment strategies.|Snowball: smallest debt first. Avalanche: highest interest first.
+What is debt consolidation?|Combining several debts into one loan.
+What is refinancing?|Replacing a loan with one on better terms.
+Name types of insurance.|Life, health and property insurance.
+What should be checked in a policy?|Cover, exclusions, premium, waiting period and claim process.
+State the importance of health insurance.|It reduces the burden of medical bills.
+How to make an informed financial decision?|Compare options, check costs and risks, and read terms.
+Name common financial pitfalls.|Overspending, no emergency fund, costly debt and fraud schemes.`);
+const E=P(`Who is an entrepreneur?|A person who starts a business and bears its risk.
+What is entrepreneurship?|The process of creating and running a new venture.
+From which word is entrepreneur derived?|French 'entreprendre', meaning to undertake.
+Who linked entrepreneurship with innovation?|Joseph Schumpeter.
+What is an innovative entrepreneur?|One who introduces new products or methods.
+What is an imitative entrepreneur?|One who copies successful ideas.
+What is edupreneurship?|Entrepreneurship in the field of education.
+What is creativity?|The ability to think of new ideas.
+What is innovation?|Putting a new idea into practical use.
+What is invention?|Creating something that did not exist before.
+What is decision making?|Choosing the best option from alternatives.
+What is a new venture?|A newly started business.
+Expand MSME.|Micro, Small and Medium Enterprises.
+What is a copyright?|Right over original literary, artistic and similar works.
+What is a patent?|An exclusive right over an invention, usually for 20 years.
+What is a trademark?|A sign that identifies the goods or services of a business.
+What is a franchise?|Permission to use a brand and business system for a fee.
+What is resource mobilisation?|Gathering the money, people and materials needed.
+What is a funding proposal?|A document asking for funds, with the plan and budget.
+What is venture capital?|Funds for high-growth new firms in return for equity.
+Who is an angel investor?|A wealthy person who invests own money in early start-ups.
+What is a business incubator?|An organisation that supports start-ups with space and guidance.
+What is capital structure?|The mix of debt and equity.
+Name the 4 Ps of marketing mix.|Product, price, place and promotion.
+What is cash management?|Planning and controlling cash inflows and outflows.
+State factors influencing entrepreneurship.|Economic, social, cultural, psychological and government factors.
+State characteristics of an entrepreneur.|Risk taking, confidence, creativity, leadership and hard work.
+Name Danhof's types of entrepreneurs.|Innovative, imitative, Fabian and drone.
+State barriers to entrepreneurship.|Lack of finance, skills and market, and fear of failure.
+State the link between creativity and entrepreneurship.|Creativity gives ideas; entrepreneurship turns them into business.
+State steps in creativity.|Preparation, incubation, illumination and verification.
+State skills of an entrepreneur.|Technical, managerial, communication and problem solving.
+State steps in problem solving.|Identify problem, find options, evaluate, choose, act and review.
+State types of assistance to an entrepreneur.|Finance, training, marketing, technology and infrastructure.
+Name sources of MSME finance.|Banks, SIDBI, MUDRA loans and PMEGP.
+How are MSMEs classified?|By investment and turnover limits. Micro: up to Rs. 2.5 crore and Rs. 10 crore. Small: Rs. 25 and 100 crore. Medium: Rs. 125 and 500 crore.
+Name Acts governing businesses.|MSMED Act 2006, Companies Act 2013, Partnership Act 1932 and LLP Act 2008.
+Name types of resources.|Financial, human, physical and intellectual.
+State the process of resource mobilisation.|Identify needs, find sources, approach them, obtain and use resources.
+What should a funding proposal contain?|Summary, business idea, market, team, budget and expected returns.
+Name traditional sources of finance.|Own savings, friends, banks, shares and debentures.
+Differentiate angel investor and venture capitalist.|Angels invest own money early. Venture capital firms invest pooled money, usually larger sums.
+State the role of finance management.|Raising, using and controlling funds.
+Name types of organisation structure.|Line, functional, line and staff, and matrix.
+State HR functions in a new firm.|Recruitment, training, pay and motivation.
+What is relationship management?|Building long-term ties with customers, suppliers and staff.
+What is cost management?|Planning, controlling and reducing costs.
+Name government initiatives.|Startup India, Make in India, MUDRA, Skill India and PMEGP.
+State features of Startup India.|Launched in 2016; offers recognition, tax benefits, funding support and easier compliance.
+What is PMMY?|Pradhan Mantri MUDRA Yojana gives collateral-free loans to micro businesses, up to Rs. 20 lakh (above Rs. 10 lakh only for those who have repaid an earlier Tarun loan).`);
+const U=P(`Name India's physiographic divisions.|Himalayas, Northern Plains, Peninsular Plateau, Desert, Coastal Plains and Islands.
+Name two drainage systems.|Himalayan and Peninsular rivers.
+What type of climate has India?|Tropical monsoon.
+Name the main cropping seasons.|Kharif, rabi and zaid.
+Name major rice States.|Uttar Pradesh, West Bengal, Punjab and Telangana.
+Name major wheat States.|Uttar Pradesh, Madhya Pradesh and Punjab.
+Which soil suits cotton?|Black soil.
+Name major sugarcane States.|Uttar Pradesh, Maharashtra and Karnataka.
+Name major iron ore States.|Odisha, Chhattisgarh, Karnataka and Jharkhand.
+Name major coal States.|Odisha, Chhattisgarh and Jharkhand.
+Name a petroleum producing area.|Mumbai High, Assam, Gujarat or Rajasthan.
+What is a census?|An official count of population, usually every ten years.
+What was India's population in 2011?|About 121 crore.
+What is unity in diversity?|Oneness despite differences.
+What is Jambudvipa?|The ancient name for a region that included India.
+What is Uttarapatha?|The ancient northern route and region.
+What is Dakshinapatha?|The ancient southern route and region.
+What is the Bhakti movement?|A movement of loving devotion to God.
+What is Sufism?|The mystical tradition of Islam.
+When was the first war of independence?|1857.
+When was the Constitution enforced?|26 January 1950.
+What is a republic?|A state with an elected head.
+What is Panchayati Raj?|Rural local self-government.
+What is the poverty line?|The minimum income or spending needed for basic needs.
+What is GDP?|The value of final goods and services produced within a country in a year.
+State features of Indian agriculture.|Monsoon dependence, small holdings and food crop dominance.
+State features of India's demography.|Uneven distribution, young population and slowing growth. The 2011 density was 382 per sq km.
+State forms of diversity in India.|Ethnic, linguistic, geographic, religious and cultural.
+Why is India called Bharat?|The name is linked to King Bharata. Article 1 says India, that is Bharat.
+State features of syncretic culture.|Blending of traditions in religion, architecture, music and literature.
+State economic impact of British rule.|Drain of wealth, decline of handicrafts and heavy land revenue.
+State political and cultural impact of British rule.|Unified administration, modern education and rise of nationalism.
+Name stages of the freedom struggle.|Moderate, extremist and Gandhian phases.
+State features of a federal system.|Two levels of government, division of powers and independent courts.
+State features of parliamentary government.|The Council of Ministers is responsible to the Lok Sabha.
+What is secularism?|The State treats all religions equally.
+What is separation of powers?|Division among legislature, executive and judiciary.
+Name the Fundamental Rights.|Equality, freedom, against exploitation, religion, culture and education, and constitutional remedies.
+State the Fundamental Duties.|Eleven duties, such as respecting the Constitution and protecting the environment.
+What are Directive Principles?|Guidelines for welfare policy; not enforceable in court.
+What is affirmative action?|Special measures, such as reservation, for disadvantaged groups.
+State aims of India's foreign policy.|Peace, strategic autonomy and national interest.
+What does trade policy do?|Promotes exports and regulates imports.
+What is sustainable development?|Meeting present needs without harming future generations.
+Differentiate absolute and relative poverty.|Absolute: lacking basic needs. Relative: poor compared with others.
+What is MPI?|Multidimensional Poverty Index: measures deprivation in health, education and living standards.
+Name social sector initiatives.|Samagra Shiksha, Ayushman Bharat and VB-G RAM G, the rural employment scheme that replaced MGNREGA in July 2026.
+Which sector contributes most to GDP?|The service sector, over half of gross value added.
+What is fiscal federalism?|Sharing of revenue and spending powers. The Finance Commission advises on devolution.
+State economic challenges of the 21st century.|Unemployment, inequality, regional imbalance and climate change.`);
+const B=[Q,G,M,F,E,U];
+const TOPICS=[
+["Financial System:Markets and institutions, financial intermediation, functions and components, economic development, Indian financial system","Financial Markets:Money market and instruments, role of the Central Bank, capital market, debt and equity markets, stock exchanges","Financial Institutions:Commercial banking, project and working capital finance, DFIs, NPA, financial inclusion, insurance, NBFCs, mutual funds","Financial Services:Leasing and hire purchase, consumer and housing finance, venture capital, factoring, bank guarantees, letter of credit, credit rating"],
+["Basic Concepts:Indirect and direct taxes, GST concept and definitions, constitutional aspects, GST Council, input tax credit, blocked credit","Supply and Levy:Composite and mixed supply, place, time and value of supply, consideration, charge and rates, reverse charge, composition levy, exemptions","Procedures:Registration, invoice, credit and debit notes, returns, electronic ledgers, assessment, interest, penalty, e-way bill, TDS, TCS, audit","E-filing and Customs Law:Return preparation and uploading, GSTR-1, GSTR-3B, GSTR-9, compliance and error handling, Customs Law"],
+["Introduction:Meaning, objectives, nature and scope, cost, financial and management accounting, cost control and reduction","Budgets and Standard Costing:Budgetary control, functional, fixed and flexible budgets, ZBB, performance and programme budgeting, variances, control ratios","Marginal Costing:Absorption and variable costing, CVP, break-even, P/V ratio, angle of incidence, margin of safety, key factor, cost indifference point","Decision Making:Relevant costs, product mix, special offers, make or buy, add or drop a line, process further, shut down, pricing"],
+["Introduction:Meaning, importance and objectives, well-being, SMART goals, personal financial plan","Budgeting and Saving:Budgeting, tracking expenses, saving, emergency funds, saving options","Investing and Credit:Investment options, risk and return, diversification, credit scores, cards and loans, debt repayment and consolidation","Financial Products:Life, health and property insurance, coverage options, informed decisions, financial pitfalls"],
+["Introduction:Evolution, factors, characteristics, types, edupreneurship, barriers, creativity, innovation, skills, decision making","Assistance and Legal Aspects:Assistance, new ventures, MSME finance, copyright, patent, trademark, franchise, governing Acts","Mobilising Resources:Types and process, funding proposal, traditional sources, venture capital, angel investors, incubators","Management and Government:Finance, capital structure, HR, marketing mix, cash, relationship and cost management, government initiatives"],
+["Geography of India:Physiography, drainage, climate, agriculture, major crops, industries and minerals, demography and census","Unity in Diversity:Forms of diversity, idea of India, syncretic culture 1000–1800 CE, British rule, freedom struggle 1857–1947","Polity and Identity:Constitution, Panchayati Raj, rights, duties, Directive Principles, affirmative action, foreign and trade policy","Indian Economy:Development, poverty and MPI, social sector, sectoral growth, regional imbalance, fiscal federalism, challenges"]];
+const ONE=[
+"Expand SEBI.|Expand RBI.|Expand IRDAI.|Who regulates pension funds in India?|Which is India's central bank?|Name one financial intermediary.|Name one financial service.|In which year was the RBI established?|Name one money market instrument.|What is notice money?|Who issues Treasury bills?|Expand CRR.|Expand SLR.|What is the repo rate?|Name India's oldest stock exchange.|Expand NSE.|What is an IPO?|Expand DFI.|Expand NBFC.|What is NAV?|Expand AMFI.|Expand SIDBI.|Expand NABARD.|Name a public sector life insurer.|Who is a lessor?|Who is a lessee?|What is a factor?|What is a down payment?|Name a credit rating agency.|Expand LC.",
+"Expand CGST.|Expand SGST.|Expand IGST.|Expand UTGST.|Who finally bears an indirect tax?|Name one tax merged into GST.|Name one item outside GST.|Which section blocks input tax credit?|Expand HSN.|Expand SAC.|Which GST applies to imports?|Expand RCM.|What is an exempt supply?|What is a zero-rated supply?|What is an outward supply?|What is an inward supply?|Expand GSTIN.|How many characters are in a GSTIN?|What does a composition dealer issue instead of a tax invoice?|Which note increases tax liability?|Expand TDS.|Expand TCS.|Expand DSC.|Expand EVC.|What is a nil return?|What is GSTR-2B?|Expand ARN.|Who levies customs duty?|Name the Act governing customs duty.|What is an import?",
+"What is cost?|Name one user of management accounts.|Is management accounting compulsory by law?|What is a cost centre?|Name one tool of management accounting.|What is a cost unit?|What is a master budget?|What is a budget period?|What is a budget manual?|Expand ZBB.|What is a cash budget?|What is a favourable variance?|What is an adverse variance?|What is a standard hour?|Name one labour variance.|Name one overhead variance.|What is variable cost?|What is fixed cost?|What is semi-variable cost?|Expand CVP.|Expand BEP.|What is the profit when contribution equals fixed cost?|Is fixed cost a product cost in marginal costing?|How is profit found from contribution?|What is a sunk cost?|What is opportunity cost?|What is an avoidable cost?|What is a product mix?|What is an export order?|What is a shut-down point?",
+"What is a need?|What is a want?|What is net worth?|What is an asset?|What is a liability?|What does M stand for in SMART?|What is a budget surplus?|What is a budget deficit?|What is interest?|What is compound interest?|Expand PPF.|Expand FD.|Expand RD.|What is inflation?|What is liquidity?|What is a dividend?|What is a portfolio?|What is a demat account?|Expand SIP.|Expand EMI.|Name a credit bureau.|What is a credit limit?|What is a secured loan?|What is a nominee?|What is a policy term?|What is sum assured?|What is an insurance claim?|What is phishing?|Expand UPI.|Why should an OTP not be shared?",
+"What is an intrapreneur?|What is a social entrepreneur?|What is a Fabian entrepreneur?|What is a drone entrepreneur?|What is brainstorming?|What is a start-up?|Name one barrier to entrepreneurship.|Name one skill of an entrepreneur.|Expand DIC.|Expand KVIC.|Expand NSIC.|Expand PMEGP.|What is Udyam registration?|For how long is a trademark registered at a time?|Who is a franchisor?|Who is a franchisee?|Which Act governs patents in India?|What is seed capital?|What is crowdfunding?|What is equity?|What is debt finance?|What is bootstrapping?|What is a business plan?|What is working capital?|What is a target market?|Name one element of the marketing mix.|What is recruitment?|Expand MUDRA.|Expand LLP.|Name one government scheme for skill training.",
+"Name the highest peak in India.|Name the longest peninsular river.|Which is India's largest State by area?|Name the southern tip of mainland India.|Name one west-flowing river.|What is the monsoon?|Name a kharif crop.|Name a rabi crop.|Name a coalfield.|What is the sex ratio?|What is the literacy rate?|How many languages are in the Eighth Schedule?|Name a Sufi saint of Ajmer.|Name one Bhakti saint.|Who built the Taj Mahal?|Name one tradition of Indian classical music.|When was the Indian National Congress formed?|Who led the Dandi March?|When did India become independent?|Who chaired the Drafting Committee?|What is the Preamble?|Which amendment added ‘Secular’ to the Preamble?|Which amendment gave Panchayats constitutional status?|Which Part contains Fundamental Rights?|What is a writ?|Expand NITI.|Expand GDP.|Which Article provides for the Finance Commission?|What is human capital?|What is per capita income?"];
+const FIVE=[
+"Explain financial intermediation with examples.|Explain the functions of the financial system.|Explain the components of the financial system.|Explain the money market instruments.|Explain the role of the RBI in the money market.|Differentiate money and capital markets.|Explain the types of mutual funds.|Explain the role of NBFCs.|Explain the causes and effects of NPAs.|Explain the process of factoring.|Explain the features of venture capital.|Explain how a letter of credit works.",
+"Differentiate direct and indirect taxes with examples.|Explain blocked credit with examples.|Explain the features of GST.|Differentiate composite and mixed supply.|Explain the composition levy.|Explain the reverse charge mechanism.|Explain the types of GST returns.|Explain the e-way bill provisions.|Explain TDS and TCS under GST.|Explain how to file GSTR-1.|Explain how to file GSTR-3B.|Explain the types of customs duty.",
+"Explain cost control and cost reduction.|Explain the objectives of management accounting.|Differentiate cost, financial and management accounting.|Explain zero base budgeting.|Differentiate fixed and flexible budgets.|Standard: 100 kg at Rs.10. Actual: 120 kg at Rs.9. Find material cost, price and usage variances.|Explain margin of safety and angle of incidence.|Explain the profit-volume ratio and its uses.|Sales Rs.2,00,000, variable cost Rs.1,20,000, fixed cost Rs.50,000. Find P/V ratio, BEP and margin of safety.|Explain relevant costs with examples.|Explain the steps in decision making.|Making needs Rs.18 variable and Rs.5 unavoidable fixed cost per unit. Buying price is Rs.21. Make or buy?",
+"Explain SMART goals with an example.|Explain the importance of financial literacy.|How would you prioritise your financial goals?|Explain the steps to prepare a budget.|Explain how to build an emergency fund.|Compare the main saving options.|Explain credit score and credit report.|Differentiate shares, bonds and mutual funds.|Explain strategies for debt repayment.|Explain the types of insurance.|Explain insurance coverage and exclusions.|Explain common financial pitfalls.",
+"Explain the characteristics of an entrepreneur.|Explain the steps in creativity.|Explain the types of entrepreneurs.|Explain copyright, patent and trademark.|Explain the merits and demerits of franchising.|Explain financial assistance to MSMEs.|Explain the types of resources.|Explain how to write a funding proposal.|Explain the role of business incubators.|Explain the marketing mix.|Explain the capital structure of a new enterprise.|Explain cash management.",
+"Explain the climate of India.|Describe India's drainage system.|Explain the features of Indian agriculture.|Explain the forms of diversity in India.|Explain the Bhakti and Sufi movements.|Explain the idea of Bharat.|Explain the Fundamental Rights.|Explain Directive Principles and affirmative action.|Explain the Panchayati Raj system.|Explain absolute and relative poverty.|Explain sustainable development.|Explain the causes of regional imbalance."];
+const EIGHT=[
+"Discuss the importance of financial intermediaries.|Discuss the role of the financial system in economic development.|Describe the structure of the Indian financial system.|Discuss the functions of stock exchanges.|Describe the Indian money market and its instruments.|Explain the primary and secondary markets in India.|Discuss mutual funds and their regulation.|Explain DFIs and financial inclusion in India.|Discuss the role of commercial banks in project and working capital finance.|Explain the types and importance of financial services.|Discuss leasing, hire purchase and housing finance.|Explain the role of credit rating agencies.",
+"Explain the constitutional aspects of GST.|Discuss the structure and functions of the GST Council.|Explain input tax credit and its conditions.|Explain the concept and scope of supply.|Discuss place, time and value of supply.|Explain GST exemptions with examples.|Describe the tax invoice and electronic ledgers.|Explain the registration procedure under GST.|Explain assessment, penalty and audit under GST.|Explain GST return preparation and uploading.|Discuss GST compliance and error handling.|Give an overview of Customs Law in India.",
+"Discuss the nature and scope of management accounting.|Explain how management accounting helps planning and control.|Discuss the importance and limitations of management accounting.|Explain budgetary control, its merits and limitations.|Explain standard costing. Standard: 500 hours at Rs.40; actual: 550 hours at Rs.38. Find the labour variances.|Price Rs.35, variable cost Rs.20 per unit, fixed cost Rs.40,000. Prepare a flexible budget for 5,000, 6,000 and 8,000 units.|Fixed cost Rs.50,000, price Rs.20, variable cost Rs.12. Find P/V ratio, BEP and units needed for Rs.30,000 profit.|Explain break-even analysis with a graph.|Explain CVP analysis and its assumptions.|Contribution: A Rs.20 (2 hours), B Rs.24 (3 hours). Only 700 hours; maximum demand 200 units each. Find the best product mix.|Explain when to accept special or export orders.|Discuss shut-down, further processing and pricing decisions.",
+"Discuss how financial decisions affect personal well-being.|Explain the objectives and scope of financial literacy.|Explain how to develop a personal financial plan.|Prepare a monthly budget for a salary of Rs.30,000 and explain it.|Explain how to track income and expenses.|Discuss the importance of saving and saving options.|Explain risk, return, diversification and asset allocation.|Discuss long-term and short-term investment strategies.|Discuss credit card, loan and debt management.|Explain the importance of life, health and property insurance.|Discuss how to make informed financial decisions.|Explain how to avoid financial fraud.",
+"Discuss the evolution of entrepreneurship and factors influencing it.|Explain an entrepreneur's decision making and problem solving.|Discuss barriers to entrepreneurship and ways to overcome them.|Discuss the assistance available to a new entrepreneur.|Explain the legal protection of intellectual property.|Discuss the Acts governing entrepreneurship.|Explain the process of resource mobilisation.|Discuss how a start-up can arrange funds.|Compare traditional finance, venture capital and angel investment.|Explain HR and organisation structure in a new enterprise.|Discuss government initiatives to promote entrepreneurship.|Discuss finance, cost and relationship management.",
+"Discuss the production and distribution of major crops.|Describe the physiographic divisions of India.|Discuss India's major minerals and demographic structure.|Discuss unity in diversity as India's strength.|Discuss syncretic culture from 1000 to 1800 CE.|Outline the freedom struggle from 1857 to 1947.|Discuss India's foreign and trade policy.|Discuss the salient features of the Indian Constitution.|Explain Centre-State relations and separation of powers.|Discuss fiscal federalism and 21st century challenges.|Discuss poverty alleviation and social sector initiatives.|Explain sectoral growth of the Indian economy since independence."];
+
+const TWO=["What is an open market operation?~The RBI buys or sells government securities to control money supply.|What is listing of securities?~Admitting securities for trading on a stock exchange.|What is priority sector lending?~Bank lending set aside for sectors such as agriculture, MSMEs and weaker sections.|What is underwriting?~A promise to buy the part of an issue that the public does not buy.|What is a depository?~An institution holding securities electronically, such as NSDL or CDSL.", "What is aggregate turnover?~All-India turnover under one PAN, including exempt, export and inter-State supplies, excluding GST and reverse charge inward supplies.|Who is a casual taxable person?~One who occasionally supplies in a State or UT where he has no fixed place of business.|What is output tax?~GST chargeable on a person’s taxable supplies, excluding reverse charge tax.|Who is an e-commerce operator?~A person who owns or manages a digital platform for electronic commerce.|What is self-assessment?~The registered person calculates the tax payable and files the return.", "What is a production budget?~A budget of units to be produced, based on sales and stock levels.|What is the cash break-even point?~The level where contribution covers only cash fixed costs.|What is idle time variance?~The cost of paid hours lost: idle hours × standard rate.|What is sales volume variance?~The effect of selling more or fewer units than budgeted.|What is a budget committee?~A group of managers that coordinates and approves budgets.", "What is a discretionary expense?~Spending that can be reduced or avoided, such as eating out.|What is KYC?~Know Your Customer: checking a customer’s identity and address.|What is a debit card?~A card that pays directly from the holder’s bank account.|What is the time value of money?~Money today is worth more than the same sum later because it can earn.|What is the credit utilisation ratio?~The share of the total credit limit that is being used.", "What is a feasibility study?~A check of whether an idea is technically, financially and commercially workable.|What is project identification?~Finding a suitable and workable business opportunity.|What is a unicorn?~A privately held start-up valued at 1 billion US dollars or more.|What is a partnership?~A business of persons who agree to share its profits.|What is intellectual property?~Creations of the mind protected by law, such as inventions and brands.", "What was the Green Revolution?~A rise in farm output from the 1960s through high-yield seeds, irrigation and fertilisers.|What is demographic dividend?~Growth potential from a large working-age population.|What is judicial review?~The power of courts to strike down unconstitutional laws.|What is non-alignment?~Not joining any military power bloc.|What is inclusive growth?~Growth whose benefits reach all sections of society."];
+// Each paper: 10x1 + 10x2 + 6x3 + 4x5 + 4x8 = 100
+const third=(s,p)=>s.split("|").filter((x,k)=>k%3===p).map(q=>[q]);
+const paper=(i,p)=>[[1,third(ONE[i],p)],[2,Array.from({length:10},(_,k)=>10*p+k<25?B[i][((10*p+k)*8)%25]:TWO[i].split("|")[10*p+k-25].split("~"))],[3,Array.from({length:6},(_,k)=>B[i][25+((6*p+k)*7)%25])],[5,third(FIVE[i],p)],[8,third(EIGHT[i],p)]];
+
+const $=id=>document.getElementById(id);
+let cur=1;
+const row=(no,title,sub,end)=>`<span class="no">${no}</span><span>${title}${sub?`<br><small>${sub}</small>`:""}</span><small>${end}</small>`;
+const link=(href,...r)=>`<a class="row" href="#${href}">${row(...r)}</a>`;
+const ques=(n,[q,a],end)=>a?`<details><summary class="row">${row(n,q,"",end)}</summary><p>${a}</p></details>`:`<div class="row">${row(n,q,"",end)}</div>`;
+function draw(){
+  const [a,b,p]=location.hash.slice(1).split("-");
+  const s=/^s[1-6]$/.test(a)?+a[1]:0; if(s)cur=s;
+  const i=cur-1;
+  $("nav").innerHTML=[["home","Home",!s],[`s${cur}-topics`,"Topics",b==="topics"],[`s${cur}-questions`,"Important Questions",b==="questions"],[`s${cur}-papers`,"Sample Papers",b&&b.startsWith("paper")]].map(([h,t,on])=>`<a href="#${h}"${on?' aria-current="page"':""}>${t}</a>`).join("");
+  if(!s){
+    $("app").innerHTML=`<header><h1>Sumit</h1><p>B.Com Semester III — Examination Preparation</p><p class="mut">Your focused space for learning, revision and academic excellence.</p></header>`+N.map(([n,d],k)=>link("s"+(k+1),"0"+(k+1),n,TOPICS[k].map(t=>t.split(":")[0]).join(" · ")+"<br>Exam: "+d,"Explore →")).join("");
+    return;
+  }
+  const [name,date]=N[i];
+  let h=`<a class="back" href="#${!b?"home":p?`s${cur}-papers`:"s"+cur}">← Back</a>`;
+  if(b==="paper"&&p>=1&&p<=3){
+    let n=0;
+    h+=`<div class="head"><small>Vikram Deb University · B.Com Semester III</small><h2>${name}</h2><p>Sample Paper ${p}</p><p><b>Full Marks: 100</b> · Time: 3 Hours</p></div><p class="mut">Instructions: Answer all questions. Figures on the right show marks. Keep answers to the point and use examples in 5 and 8 mark answers.</p><p class="mut tip">Tap a 2 or 3 mark question to check its answer.</p>`+paper(i,p-1).map(([m,list],k)=>`<h3>Section ${"ABCDE"[k]} <small>${list.length} × ${m} = ${list.length*m} marks</small></h3>`+list.map(x=>ques(++n+".",x,`[${m}]`)).join("")).join("")+`<p style="text-align:right"><b>Total: 100 marks</b></p>`;
+  } else {
+    h+=`<div class="head"><small>Subject 0${cur} · Exam: ${date}</small><h2>${name}</h2></div><select id="pick" aria-label="Change subject">${N.map((x,k)=>`<option value="${k+1}"${k===i?" selected":""}>${x[0]}</option>`).join("")}</select>`;
+    if(b==="topics") h+=TOPICS[i].map((t,k)=>{const [u,d]=t.split(":");return `<h3>Unit ${k+1} · ${u}</h3><p>${d}</p>`}).join("");
+    else if(b==="questions") h+=`<input id="find" type="search" placeholder="Search questions" aria-label="Search questions"><div id="list"></div>`;
+    else if(b==="papers") h+=[1,2,3].map(k=>link(`s${cur}-paper-${k}`,"0"+k,"Sample Paper "+k,"34 questions · 3 hours","100 marks")).join("");
+    else h+=link(`s${cur}-topics`,"01","Topics","Four units from the syllabus","→")+link(`s${cur}-questions`,"02","Important Questions","Top 50 with answers","→")+link(`s${cur}-papers`,"03","Sample Papers","Three papers of 100 marks","→");
+  }
+  $("app").innerHTML=h;
+  if($("pick"))$("pick").onchange=e=>location.hash="s"+e.target.value+(b?"-"+b:"");
+  if(b==="questions"){
+    const list=()=>{const f=$("find").value.toLowerCase();$("list").innerHTML=B[i].map((x,k)=>x[0].toLowerCase().includes(f)?ques(k+1+".",x,(k<25?2:3)+" marks"):"").join("")||"<p>No question matches. Try another word.</p>"};
+    $("find").oninput=list;list();
+  }
+}
+addEventListener("hashchange",()=>{draw();scrollTo(0,0)});
+draw();
+</script>
+</body>
+</html>
